@@ -1,0 +1,5 @@
+﻿  Date Library.cpp
+C:\Users\devah\OneDrive\Desktop\Course 10\Date Library\Date Library\clsDate.h(479,31): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Date%20Library.cpp')
+  
+  Date Library.vcxproj -> C:\Users\devah\OneDrive\Desktop\Course 10\Date Library\x64\Debug\Date Library.exe
